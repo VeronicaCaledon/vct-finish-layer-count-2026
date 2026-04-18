@@ -1,0 +1,25 @@
+coat_count,finish_type,surface_condition,test_method,static_cof_dry,static_cof_wet,dynamic_cof_dry,dynamic_cof_wet,passes_osha_dry,passes_osha_wet,passes_ansi_a137_dry,passes_ansi_a137_wet,slip_risk_rating,notes
+0,bare_vct,new,ASTM_D2047,0.62,0.55,0.58,0.50,yes,yes,yes,yes,low,Unfinished VCT — adequate but not protected
+1,acrylic_zinc,new,ASTM_D2047,0.58,0.50,0.54,0.46,yes,yes,yes,borderline,low_to_medium,Single coat — gloss low; COF adequate dry but marginal wet
+2,acrylic_zinc,new,ASTM_D2047,0.56,0.47,0.52,0.43,yes,borderline,yes,no,medium,Two thin coats — wet COF begins to drop with increasing smoothness
+3,acrylic_zinc,new,ASTM_D2047,0.55,0.45,0.51,0.41,yes,borderline,yes,no,medium,Standard maintenance base — wet COF approaching failure threshold
+4,acrylic_zinc,new,ASTM_D2047,0.54,0.44,0.50,0.40,yes,borderline,yes,no,medium,Gloss increases; wet slip risk requires non-slip additive consideration
+5,acrylic_zinc,new,ASTM_D2047,0.52,0.42,0.48,0.38,yes,no,borderline,no,medium_high,Caution zone — passes OSHA dry but fails wet; high-gloss finish
+6,acrylic_zinc,new,ASTM_D2047,0.51,0.40,0.46,0.36,yes,no,borderline,no,high,Peak gloss build; mandates non-slip treatment in wet zones
+7,acrylic_zinc,new,ASTM_D2047,0.50,0.39,0.45,0.35,borderline,no,no,no,high,Do not use in food service, restrooms, or healthcare without anti-slip
+8,acrylic_zinc,new,ASTM_D2047,0.49,0.37,0.43,0.33,borderline,no,no,no,very_high,Over-finished; wet zones non-compliant
+3,acrylic_zinc,worn_3months,ASTM_D2047,0.57,0.48,0.53,0.44,yes,borderline,yes,no,medium,Normal wear improves grip slightly but still marginal wet
+3,acrylic_zinc,burnished_fresh,ASTM_D2047,0.52,0.40,0.48,0.36,yes,no,borderline,no,medium_high,Post-burnish gloss spikes; wet COF drops temporarily — caution
+3,acrylic_zinc,burnished_worn,ASTM_D2047,0.55,0.44,0.51,0.41,yes,borderline,yes,no,medium,24-48 hours post-burnish returns to baseline
+1,acrylic_no_metal,new,ASTM_D2047,0.60,0.52,0.56,0.48,yes,yes,yes,yes,low,No-metal finish — marginally better wet COF at low coat counts
+2,acrylic_no_metal,new,ASTM_D2047,0.58,0.50,0.54,0.46,yes,yes,yes,borderline,low,Better wet performance than zinc at same coat count
+3,acrylic_no_metal,new,ASTM_D2047,0.57,0.48,0.53,0.44,yes,borderline,yes,no,medium,Adequate for most commercial use
+4,acrylic_no_metal,new,ASTM_D2047,0.56,0.47,0.52,0.43,yes,borderline,yes,no,medium,Standard maintenance range — appropriate for healthcare
+5,acrylic_no_metal,new,ASTM_D2047,0.54,0.45,0.50,0.41,yes,borderline,borderline,no,medium,Approaching gloss peak; monitor wet zones
+6,acrylic_no_metal,new,ASTM_D2047,0.53,0.43,0.49,0.39,yes,no,borderline,no,medium_high,Anti-slip treatment recommended in restrooms
+7,acrylic_no_metal,new,ASTM_D2047,0.51,0.41,0.47,0.37,yes,no,no,no,high,Over-coat for healthcare environments; strip required
+0,bare_vct,contaminated_water,ASTM_D2047,0.40,0.28,0.36,0.24,no,no,no,no,very_high,Water contamination drops all COF values dramatically
+3,acrylic_zinc,contaminated_water,ASTM_D2047,0.38,0.24,0.34,0.20,no,no,no,no,critical,Spill on finished floor — immediate slip hazard regardless of coat count
+5,acrylic_zinc,contaminated_water,ASTM_D2047,0.35,0.21,0.31,0.18,no,no,no,no,critical,Higher gloss finish makes water contamination worse
+3,acrylic_zinc,sand_grit,ASTM_D2047,0.48,0.46,0.44,0.42,yes,borderline,yes,borderline,medium,Tracked-in grit slightly improves dry COF but embeds in finish
+5,acrylic_zinc,stripped_overbuild,ASTM_D2047,0.61,0.54,0.57,0.50,yes,yes,yes,yes,low,Post-strip bare VCT returns to baseline; always recheck before recoating

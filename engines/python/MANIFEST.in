@@ -1,0 +1,3 @@
+include README.md
+include LICENSE
+recursive-include vct_finish_layer_count_2026 *.py py.typed

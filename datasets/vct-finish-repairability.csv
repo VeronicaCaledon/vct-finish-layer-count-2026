@@ -1,0 +1,26 @@
+coat_count,finish_type,traffic_level,months_in_service,wear_depth_mils,coats_remaining_above_seal,spot_repair_viable,spot_repair_method,full_strip_required,strip_difficulty_rating,strip_time_min_per_1000sqft,recoat_adhesion_risk,repairability_score_1to10,notes
+1,acrylic_zinc,low,1,0.2,0.8,no,none,yes,easy,18,low,2,Single coat worn through at any traffic point; strip and full recoat mandatory
+1,acrylic_zinc,medium,1,0.6,0.4,no,none,yes,easy,18,low,1,Medium traffic destroys single coat within 1 month; not viable
+2,acrylic_zinc,low,3,0.3,1.8,borderline,scrub_and_recoat,no,easy,20,low,4,Marginally repairable with 1 recoat if caught early
+2,acrylic_zinc,medium,2,0.8,1.2,no,none,yes,easy,20,low,2,Medium traffic exceeds 2-coat capacity; strip required at 2 months
+3,acrylic_zinc,low,6,0.4,3.2,yes,scrub_and_recoat,no,easy,22,low,6,Good repairability; 1-2 spot coats restore appearance
+3,acrylic_zinc,medium,4,0.8,2.8,yes,scrub_and_recoat,no,easy,22,low,6,Adequate for quarterly maintenance cycle
+3,acrylic_zinc,high,2,1.2,2.4,borderline,scrub_and_recoat,no,easy,22,low,5,High traffic reduces coat count quickly; monitor monthly
+4,acrylic_zinc,low,12,0.5,4.6,yes,scrub_and_recoat,no,easy,24,low,8,Excellent repairability — good wear buffer
+4,acrylic_zinc,medium,6,0.9,4.2,yes,scrub_and_recoat,no,easy,24,low,8,Optimal medium-traffic maintenance range
+4,acrylic_zinc,high,3,1.4,3.8,yes,scrub_and_recoat,no,easy,24,low,7,High traffic still repairable with 2 spot coats at 3 months
+5,acrylic_zinc,low,18,0.6,5.4,yes,scrub_and_recoat,no,easy,26,low,9,Best low-traffic longevity
+5,acrylic_zinc,medium,9,1.0,5.0,yes,scrub_and_recoat,no,easy,26,low,9,Excellent all-round; 1-2 coats per maintenance visit
+5,acrylic_zinc,high,5,1.6,4.4,yes,scrub_and_recoat,no,easy,26,low,8,High-traffic optimum for repairability
+6,acrylic_zinc,low,24,0.7,6.6,yes,scrub_and_recoat,no,moderate,30,low,9,Excellent but approaching strip planning horizon
+6,acrylic_zinc,medium,12,1.1,6.1,yes,scrub_and_recoat,no,moderate,30,low,9,Peak repairability zone; plan strip at 24-month mark
+6,acrylic_zinc,high,7,1.8,5.4,yes,scrub_and_recoat,no,moderate,30,low,8,Good; quarterly recoat extends service life
+7,acrylic_zinc,medium,14,1.2,7.2,yes,scrub_and_recoat,no,moderate,34,medium,8,Slight adhesion risk on new coat — scuff-sand before recoating
+8,acrylic_zinc,medium,16,1.3,8.3,borderline,scrub_and_recoat,no,moderate,38,medium,6,Buildup detected; new coats may not bond cleanly
+9,acrylic_zinc,medium,18,1.4,9.4,borderline,scrub_and_recoat,yes,hard,45,high,4,Strip recommended; adhesion increasingly unreliable
+10,acrylic_zinc,medium,20,1.5,10.5,no,none,yes,hard,52,very_high,2,Mandatory strip; thick buildup resists standard stripper chemistry
+12,acrylic_zinc,medium,24,1.6,12.8,no,none,yes,very_hard,65,very_high,1,Severe buildup; may require multiple strip passes or gel stripper
+14,acrylic_zinc,medium,28,1.7,15.0,no,none,yes,extreme,85,critical,1,Extreme buildup; heat gun and mechanical grinding may be needed
+4,high_solids,medium,6,0.7,6.5,yes,scrub_and_recoat,no,easy,20,low,10,High-solids excellent repairability — thick per coat builds buffer fast
+5,high_solids,medium,10,0.9,8.1,yes,scrub_and_recoat,no,moderate,26,low,9,Optimal for high-solids; 5 coats = ~8 mils total
+6,high_solids,medium,12,1.1,9.7,borderline,scrub_and_recoat,no,moderate,32,medium,7,Beginning overbuild zone for high-solids product

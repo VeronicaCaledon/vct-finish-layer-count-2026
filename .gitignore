@@ -1,0 +1,29 @@
+SESSION_STATE.md
+LIVE_URLS.md
+TODO.md
+CLAUDE.md
+.npmrc
+.env
+*.nsec
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Elixir
+engines/elixir/_build/
+engines/elixir/deps/
+engines/elixir/doc/
+
+# Ruby
+engines/ruby/*.gem
+
+# Java / Maven
+engines/java/target/
+
+# Rust
+engines/rust/target/
+
+# Node
+engines/npm/node_modules/

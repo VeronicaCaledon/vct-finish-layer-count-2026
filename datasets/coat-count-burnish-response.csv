@@ -1,0 +1,29 @@
+coat_count,finish_type,finish_solids_pct,finish_brand_example,mil_thickness_per_coat,total_mil_thickness,burnish_machine_rpm,burnish_gloss_units_initial,burnish_gloss_units_after_1pass,burnish_gloss_units_after_3pass,burnish_response_rating,burnish_heat_risk,days_to_first_burnish,notes
+1,acrylic_zinc,18,Spartan Shineline,1.2,1.2,1500,12,18,22,poor,low,3,Base seal only — not a finish layer; do not burnish
+2,acrylic_zinc,18,Spartan Shineline,1.2,2.4,1500,22,30,34,poor,low,3,Minimum viable but burnish gloss plateaus quickly; no buffer for wear
+3,acrylic_zinc,18,Spartan Shineline,1.2,3.6,1500,34,52,60,fair,low,5,Acceptable minimum for low-traffic corridor; limited repairability
+4,acrylic_zinc,18,Spartan Shineline,1.2,4.8,1500,42,64,74,good,low,5,Standard maintenance baseline; adequate burnish response
+5,acrylic_zinc,18,Spartan Shineline,1.2,6.0,1500,48,72,82,good,low,7,Good wear buffer; recommended for medium-traffic commercial
+6,acrylic_zinc,18,Spartan Shineline,1.2,7.2,2000,52,78,88,excellent,low,7,Optimal range — full gloss development; easy spot repair
+7,acrylic_zinc,18,Spartan Shineline,1.2,8.4,2000,54,80,90,excellent,low,7,High-traffic optimum; excellent repairability
+8,acrylic_zinc,18,Spartan Shineline,1.2,9.6,2000,54,80,89,excellent,medium,10,Diminishing returns begin; adhesion risk if base incompatible
+9,acrylic_zinc,18,Spartan Shineline,1.2,10.8,2000,53,79,87,good,medium,10,Buildup zone; some yellowing possible; harder to strip
+10,acrylic_zinc,18,Spartan Shineline,1.2,12.0,2000,51,75,82,good,high,10,Overbuild — heat retention during burnish; delamination risk
+12,acrylic_zinc,18,Spartan Shineline,1.2,14.4,3000,44,60,66,fair,high,14,UHS burnish can cause surface melting / streaking
+14,acrylic_zinc,18,Spartan Shineline,1.2,16.8,3000,38,50,55,poor,very_high,14,Severe overbuild; strip cycle mandatory before any further maintenance
+1,acrylic_no_metal,17,Diversey Carefree,1.1,1.1,1500,10,15,18,poor,low,3,No-metal finish — slightly lower initial gloss
+2,acrylic_no_metal,17,Diversey Carefree,1.1,2.2,1500,18,26,30,poor,low,3,Adequate base but gloss ceiling is lower than zinc-cross-linked
+3,acrylic_no_metal,17,Diversey Carefree,1.1,3.3,1500,28,44,52,fair,low,5,Low-traffic acceptable
+4,acrylic_no_metal,17,Diversey Carefree,1.1,4.4,1500,36,56,66,good,low,5,Standard baseline for no-metal product
+5,acrylic_no_metal,17,Diversey Carefree,1.1,5.5,1500,42,64,74,good,low,7,Good range; lower slip risk profile than zinc crosslinked at same thickness
+6,acrylic_no_metal,17,Diversey Carefree,1.1,6.6,2000,44,68,78,good,low,7,Good all-around; suits healthcare environments
+7,acrylic_no_metal,17,Diversey Carefree,1.1,7.7,2000,46,70,80,excellent,low,7,Peak range for this product type
+8,acrylic_no_metal,17,Diversey Carefree,1.1,8.8,2000,44,68,76,excellent,medium,10,Usable but approaching adhesion risk threshold
+10,acrylic_no_metal,17,Diversey Carefree,1.1,11.0,2000,40,60,66,good,high,14,Overbuild — strip recommended at next scheduled cycle
+1,high_solids,25,SC Johnson Vectra,1.8,1.8,1500,18,26,30,poor,low,5,High-solids finish needs fewer coats overall
+2,high_solids,25,SC Johnson Vectra,1.8,3.6,1500,30,48,58,fair,low,5,Minimum 2 coats gives workable layer but no real gloss depth
+3,high_solids,25,SC Johnson Vectra,1.8,5.4,2000,46,70,82,good,low,7,Three coats of high-solids equals 5-6 coats of standard
+4,high_solids,25,SC Johnson Vectra,1.8,7.2,2000,54,82,92,excellent,low,7,Optimum for high-solids — rich gloss; excellent burnish
+5,high_solids,25,SC Johnson Vectra,1.8,9.0,2000,56,84,94,excellent,medium,7,Peak performance; diminishing gloss gain above this
+6,high_solids,25,SC Johnson Vectra,1.8,10.8,2000,54,80,88,excellent,medium,10,Acceptable but strip cycle should be planned within 12 months
+8,high_solids,25,SC Johnson Vectra,1.8,14.4,3000,46,66,72,good,high,14,Overbuild threshold crossed; burnish heat risk elevated

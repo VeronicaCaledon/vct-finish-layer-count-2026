@@ -1,0 +1,30 @@
+{
+    "name": "veronicacaledon/vct-finish-layer-count-2026",
+    "description": "VCT floor finish coat count optimizer — burnishing response, repairability, and COF/slip compliance calculator for commercial VCT maintenance programs",
+    "type": "library",
+    "license": "MIT",
+    "version": "0.1.0",
+    "authors": [
+        {
+            "name": "Veronica Caledon",
+            "email": "service@binx.ca",
+            "homepage": "https://www.binx.ca/floor-care.php",
+            "role": "Developer"
+        }
+    ],
+    "keywords": ["vct", "floor-finish", "burnishing", "cof", "commercial-cleaning", "slip-resistance"],
+    "homepage": "https://www.binx.ca/floor-care.php",
+    "support": {
+        "source": "https://github.com/veronica_caledon/vct-finish-layer-count-2026",
+        "issues": "https://github.com/veronica_caledon/vct-finish-layer-count-2026/issues"
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "VeronicaCaledon\\VctFinishLayerCount2026\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
